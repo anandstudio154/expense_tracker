@@ -1,0 +1,79 @@
+@keyframes appear {
+    0% {
+        opacity: 0%;
+    }
+
+    100% {
+        opacity: 100%;
+    }
+}
+
+body {
+    background: radial-gradient(circle at bottom, #1e40af 0%, #0f172a 50%, #030712 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgba(0, 145, 255, 0.892);
+}
+
+#container {
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 136, 0, 0.626);
+    animation: appear 5s forwards;
+}
+
+#desc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid yellow;
+    border-radius: 10px;
+    color: rgb(44, 255, 44);
+    padding: 8px;
+    margin: 8px;
+}
+
+input {
+    border-radius: 5px;
+    background-color: rgba(128, 128, 128, 0);
+    color: white;
+}
+
+button {
+    border-radius: 5px;
+    background: rgba(146, 78, 254, 0.645);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover {
+    scale: 1.1;
+}
+
+#total {
+    color: yellow;
+}
+
+table {
+    border-radius: 5px;
+    border-color: orange;
+    padding: 10px;
+    color: rgb(3, 255, 3);
+    ;
+}
+
+#expenseList {
+    border: 1px solid yellow;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 10px;
+}
